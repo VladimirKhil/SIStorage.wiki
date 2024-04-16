@@ -12,4 +12,5 @@ Optional methods:
 * `GET /api/v1/packages/{packageId}/download` (or any other link): set package.contentUri field to this value and use this link to increment package download counter and redirect client to direct download link after that
 * `POST /api/v1/packages/random`: generate random package (if random generation is supported in _info_ response)
 
-[swagger.json](https://github.com/VladimirKhil/SIStorage/files/14966957/swagger.json)
+[swagger.json](https://github.com/VladimirKhil/SIStorage/files/15002434/swagger.json)
+
